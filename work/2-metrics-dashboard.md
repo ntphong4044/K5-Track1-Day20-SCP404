@@ -211,4 +211,4 @@ Có trong dashboard (bảng và biểu đồ quy mô nhóm). Định nghĩa và 
 **Giả thuyết ở Bước 1 được kiểm:**
 - **H1: Sai** (sau khi kiểm soát độ đều đặn). Chênh lệch thô 77,9% vs 63,0% biến mất, thậm chí đảo chiều, khi so người học cùng ≥2 ngày (insight 3).
 - **H2: Chưa đủ data.** Trong số người học tuần 16–22/11, chỉ **6 người** viết sổ. Tuần sau 1/6 quay lại (16,7%), người không viết 44/135 (32,6%). Mẫu quá nhỏ, và sổ mới ra mắt được 2 tuần.
-- **H3: Đúng.** 57,0% tin ở mức 0–1, 12,7% ở mức 3–4 (nhãn model trên mẫu 300; độ tin cậy của nhãn model xem `3-labeling/agreement.md`).
+- **H3: Đúng.** 57,0% tin ở mức 0–1, 12,7% ở mức 3–4 (nhãn model trên mẫu 300). Model khớp nhãn tay chốt 24/30 (80%) và không bao giờ đẩy tin lên mức sâu hơn nhãn chốt, nên 12,7% là cận dưới. Theo cách nhóm hiểu luật 10 thì mức 0–1 là 50,0%; kết luận không đổi (xem `3-labeling/agreement.md`).

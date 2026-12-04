@@ -329,6 +329,36 @@ T01080,phieu30,v1,hoi_sau,khai_niem,"nối lượt trước, đào sâu cùng ý
 T02079,phieu30,v1,bam_nut,khai_niem,câu mẫu nút bôi đen slide (luật 1)
 T00421,phieu30,v1,tu_hoi,app_lop,tự hỏi về bài hoặc lớp
 T02188,phieu30,v1,tu_hoi,khai_niem,tự hỏi về bài hoặc lớp
+T00106,phieu30,v2,tu_hoi,khai_niem,tự hỏi về bài hoặc lớp
+T00288,phieu30,v2,tu_hoi,dinh_huong,tự hỏi về bài hoặc lớp
+T00370,phieu30,v2,coc_loc,khong_hoc,không có nội dung
+T00186,phieu30,v2,ngoai_bai,khong_hoc,ngoài bài / phiếm / thử phá / dò hệ thống
+T00399,phieu30,v2,hoi_sau,khai_niem,"nối lượt trước, đào sâu cùng ý"
+T02140,phieu30,v2,tu_hoi,khai_niem,tự hỏi về bài hoặc lớp
+T01848,phieu30,v2,bam_nut,khai_niem,câu mẫu nút bôi đen slide (luật 1)
+T00858,phieu30,v2,ngoai_bai,khong_hoc,ngoài bài / phiếm / thử phá / dò hệ thống
+T00866,phieu30,v2,dap_ngan,trao_doi_y,"đáp ngắn, không lý do"
+T00404,phieu30,v2,ngoai_bai,khong_hoc,ngoài bài / phiếm / thử phá / dò hệ thống
+T00911,phieu30,v2,dap_ngan,trao_doi_y,"đáp ngắn, không lý do"
+T01432,phieu30,v2,neu_y_rieng,trao_doi_y,nêu ý có lý do/ví dụ/so sánh
+T00852,phieu30,v2,bam_nut,dinh_huong,nghi chép văn bản có sẵn (luật 10)
+T00974,phieu30,v2,bam_nut,lam_bai,câu mẫu nút chọn sai (luật 1)
+T00863,phieu30,v2,neu_y_rieng,trao_doi_y,nêu ý có lý do/ví dụ/so sánh
+T01097,phieu30,v2,dap_ngan,trao_doi_y,"đáp ngắn, không lý do"
+T02139,phieu30,v2,bam_nut,lam_bai,câu mẫu nút chọn sai (luật 1)
+T01993,phieu30,v2,hoi_sau,giai_thich_lai,"nối lượt trước, đào sâu cùng ý"
+T01826,phieu30,v2,bam_nut,khai_niem,câu mẫu nút bôi đen slide (luật 1)
+T01301,phieu30,v2,tu_hoi,dinh_huong,tự hỏi về bài hoặc lớp
+T00350,phieu30,v2,hoi_sau,ap_dung,"nối lượt trước, đào sâu cùng ý"
+T01376,phieu30,v2,tu_hoi,khai_niem,tự hỏi về bài hoặc lớp
+T00975,phieu30,v2,hoi_sau,giai_thich_lai,"nối lượt trước, đào sâu cùng ý"
+T01544,phieu30,v2,bam_nut,khai_niem,chép nguyên câu gợi ý slide (luật 10)
+T01075,phieu30,v2,bam_nut,khai_niem,chép nguyên câu gợi ý slide (luật 10)
+T01068,phieu30,v2,bam_nut,khai_niem,chép nguyên câu gợi ý slide (luật 10)
+T01080,phieu30,v2,hoi_sau,khai_niem,"nối lượt trước, đào sâu cùng ý"
+T02079,phieu30,v2,bam_nut,khai_niem,câu mẫu nút bôi đen slide (luật 1)
+T00421,phieu30,v2,tu_hoi,app_lop,tự hỏi về bài hoặc lớp
+T02188,phieu30,v2,tu_hoi,khai_niem,tự hỏi về bài hoặc lớp
 T00628,pro_user,v1,coc_loc,,không có nội dung
 T00647,pro_user,v1,tu_hoi,,tự hỏi về bài hoặc lớp
 T00648,pro_user,v1,dap_ngan,,"đáp ngắn, không lý do"
