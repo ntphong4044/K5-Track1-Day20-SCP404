@@ -1,0 +1,11 @@
+ma_hv,video,dur,uniq_sec,raw_sec,coverage,has_ended,seek_to_end,complete
+HV8B8633,d01-r1-v03,195.1,195.1,195.1,1.0,True,False,True
+HVBE2A01,d03-r2-v01,229.2,0.0,0.0,0.0,False,False,False
+HV29842F,d08-r1-v03,220.3,205.8,447.0,0.934,False,False,True
+HVE3FF21,d14-r1-v01,268.1,0.0,0.0,0.0,False,False,False
+HV576963,d03-r2-v02,182.4,5.6,5.6,0.031,False,False,False
+HVFA5331,d14-r1-v06,252.4,252.4,252.4,1.0,True,False,True
+HVC710AE,d04-r3-v06,232.4,232.4,232.4,1.0,True,False,True
+HVFA75C6,d13-r1-v01,292.0,104.7,104.7,0.359,False,False,False
+HVAB72D7,d05-r2-v03,225.0,225.0,343.5,1.0,True,False,True
+HV96C2EC,d03-r2-v02,182.4,134.5,134.5,0.737,False,False,False

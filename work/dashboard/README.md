@@ -1,5 +1,5 @@
 # dashboard/
 
-- `dashboard.png` (hoặc `dashboard.pdf`): ảnh chụp toàn bộ dashboard, **bắt buộc**.
-- Nguồn, chọn một: link Google Sheets hoặc Looker Studio (để quyền xem) ghi trong `2-metrics-dashboard.md`; hoặc file `.xlsx`; hoặc file `.html`.
-- File nguồn **chỉ chứa bảng đã tổng hợp**, không dán data gốc hay chữ người học vào.
+- `dashboard.png`: ảnh chụp toàn bộ dashboard (phần A, B, C), **bắt buộc**.
+- `index.html`: nguồn, mở bằng trình duyệt; rê chuột lên điểm hay cột để xem số, bấm "Bảng số liệu" để xem bảng. Chỉ chứa bảng đã tổng hợp, không có data gốc hay chữ người học.
+- Dựng lại: `python work/analysis/dashboard.py` (sau `metrics.py`, `segments.py`).

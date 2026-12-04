@@ -1,0 +1,86 @@
+
+=== HV8B8633 × d01-r1-v03 | dài 195.1s | luật: phủ 100.0% → HẾT
+  2026-11-23 23:32:24 video_opened {'mo_tu_giay': 0.0}
+  2026-11-23 23:32:57 video_segments_flushed {'cac_doan_da_xem': '0-27.7', 'ly_do_ghi': 'hidden'}
+  2026-11-23 23:40:18 video_segments_flushed {'cac_doan_da_xem': '27.7-124.2', 'ly_do_ghi': 'pause'}
+  2026-11-23 23:41:11 video_segments_flushed {'cac_doan_da_xem': '124.2-195.1', 'ly_do_ghi': 'ended'}
+  2026-11-23 23:41:11 video_ended {}
+
+=== HVBE2A01 × d03-r2-v01 | dài 229.2s | luật: phủ 0.0% → chưa
+  2026-11-11 18:19:50 video_opened {'mo_tu_giay': 0.0}
+  2026-11-11 18:20:40 video_opened {'mo_tu_giay': 0.0}
+
+=== HV29842F × d08-r1-v03 | dài 220.3s | luật: phủ 93.4% → HẾT
+  2026-11-28 09:43:21 video_opened {'mo_tu_giay': 0.0}
+  2026-11-28 09:45:04 video_seeked {'tua_tu_giay': 91.9, 'tua_den_giay': 70.5}
+  2026-11-28 09:46:47 video_segments_flushed {'cac_doan_da_xem': '0-91.9;70.5-154.4', 'ly_do_ghi': 'pause'}
+  2026-11-28 09:47:10 video_segments_flushed {'cac_doan_da_xem': '154.4-178.4', 'ly_do_ghi': 'hidden'}
+  2026-11-28 09:47:48 video_segments_flushed {'cac_doan_da_xem': '178.4-205.8', 'ly_do_ghi': 'pause'}
+  2026-11-28 09:48:36 video_seeked {'tua_tu_giay': 205.8, 'tua_den_giay': 0.0}
+  2026-11-28 09:48:51 video_seeked {'tua_tu_giay': 205.8, 'tua_den_giay': 191.8}
+  2026-11-28 09:49:09 video_segments_flushed {'cac_doan_da_xem': '0-205.8;191.8-205.8', 'ly_do_ghi': 'unmount'}
+
+=== HVE3FF21 × d14-r1-v01 | dài 268.1s | luật: phủ 0.0% → chưa
+  2026-11-28 12:46:22 video_opened {'mo_tu_giay': 0.0}
+  2026-11-28 12:46:33 video_segments_flushed {'ly_do_ghi': 'hidden'}
+  2026-11-28 12:47:30 video_segments_flushed {'ly_do_ghi': 'hidden'}
+  2026-11-28 12:50:02 video_segments_flushed {'ly_do_ghi': 'hidden'}
+  2026-11-28 12:53:30 video_opened {'mo_tu_giay': 0.0}
+  2026-11-28 12:53:31 video_segments_flushed {'ly_do_ghi': 'hidden'}
+  2026-11-28 13:45:44 video_opened {'mo_tu_giay': 0.0}
+  2026-11-28 13:45:45 video_segments_flushed {'ly_do_ghi': 'hidden'}
+
+=== HV576963 × d03-r2-v02 | dài 182.4s | luật: phủ 3.1% → chưa
+  2026-11-11 11:21:50 video_opened {'mo_tu_giay': 0.0}
+  2026-11-11 11:21:54 video_segments_flushed {'ly_do_ghi': 'hidden'}
+  2026-11-11 11:21:55 video_opened {'mo_tu_giay': 0.0}
+  2026-11-11 11:22:11 video_segments_flushed {'cac_doan_da_xem': '0-5.6', 'ly_do_ghi': 'unmount'}
+
+=== HVFA5331 × d14-r1-v06 | dài 252.4s | luật: phủ 100.0% → HẾT
+  2026-11-26 10:57:21 video_opened {'mo_tu_giay': 0.0}
+  2026-11-26 11:00:47 video_segments_flushed {'cac_doan_da_xem': '0-196.5', 'ly_do_ghi': 'pause'}
+  2026-11-26 11:01:01 video_segments_flushed {'cac_doan_da_xem': '196.5-252.4', 'ly_do_ghi': 'ended'}
+  2026-11-26 11:01:01 video_ended {}
+
+=== HVC710AE × d04-r3-v06 | dài 232.4s | luật: phủ 100.0% → HẾT
+  2026-11-09 23:09:14 video_opened {'mo_tu_giay': 0.0}
+  2026-11-09 23:09:59 video_segments_flushed {'cac_doan_da_xem': '0-31', 'ly_do_ghi': 'hidden'}
+  2026-11-09 23:10:03 video_segments_flushed {'cac_doan_da_xem': '31-43.4', 'ly_do_ghi': 'hidden'}
+  2026-11-09 23:11:12 video_segments_flushed {'cac_doan_da_xem': '43.4-100.6', 'ly_do_ghi': 'hidden'}
+  2026-11-09 23:12:19 video_segments_flushed {'cac_doan_da_xem': '100.6-157.5', 'ly_do_ghi': 'pause'}
+  2026-11-09 23:13:31 video_segments_flushed {'ly_do_ghi': 'pause'}
+  2026-11-09 23:13:55 video_segments_flushed {'cac_doan_da_xem': '157.5-232.4', 'ly_do_ghi': 'ended'}
+  2026-11-09 23:13:55 video_ended {}
+
+=== HVFA75C6 × d13-r1-v01 | dài 292.0s | luật: phủ 35.9% → chưa
+  2026-11-25 06:19:59 video_opened {'mo_tu_giay': 0.0}
+  2026-11-25 06:21:44 video_segments_flushed {'cac_doan_da_xem': '0-104.7', 'ly_do_ghi': 'hidden'}
+  2026-11-25 06:23:24 video_opened {'mo_tu_giay': 0.0}
+  2026-11-25 06:23:26 video_segments_flushed {'ly_do_ghi': 'hidden'}
+  2026-11-25 06:23:30 video_segments_flushed {'ly_do_ghi': 'hidden'}
+
+=== HVAB72D7 × d05-r2-v03 | dài 225.0s | luật: phủ 100.0% → HẾT
+  2026-11-30 00:32:51 video_opened {'mo_tu_giay': 0.0}
+  2026-11-30 00:33:52 video_seeked {'tua_tu_giay': 88.0, 'tua_den_giay': 59.6}
+  2026-11-30 00:34:27 video_seeked {'tua_tu_giay': 109.3, 'tua_den_giay': 59.6}
+  2026-11-30 00:35:47 video_segments_flushed {'cac_doan_da_xem': '0-88;59.6-109.3;59.6-171.9', 'ly_do_ghi': 'pause'}
+  2026-11-30 00:36:17 video_seeked {'tua_tu_giay': 184.7, 'tua_den_giay': 144.3}
+  2026-11-30 00:36:18 video_seeked {'tua_tu_giay': 144.3, 'tua_den_giay': 144.3}
+  2026-11-30 00:36:50 video_segments_flushed {'cac_doan_da_xem': '171.9-184.7;144.3-184.7', 'ly_do_ghi': 'pause'}
+  2026-11-30 00:37:20 video_segments_flushed {'cac_doan_da_xem': '184.7-225', 'ly_do_ghi': 'ended'}
+  2026-11-30 00:37:20 video_ended {}
+
+=== HV96C2EC × d03-r2-v02 | dài 182.4s | luật: phủ 73.7% → chưa
+  2026-11-11 08:43:05 video_opened {'mo_tu_giay': 0.0}
+  2026-11-11 08:44:10 video_segments_flushed {'cac_doan_da_xem': '0-51', 'ly_do_ghi': 'pause'}
+  2026-11-11 08:45:01 video_segments_flushed {'cac_doan_da_xem': '51-67.7', 'ly_do_ghi': 'pause'}
+  2026-11-11 08:45:22 video_segments_flushed {'cac_doan_da_xem': '67.7-80.7', 'ly_do_ghi': 'pause'}
+  2026-11-11 08:46:19 video_segments_flushed {'cac_doan_da_xem': '80.7-124.3', 'ly_do_ghi': 'pause'}
+  2026-11-11 08:47:08 video_segments_flushed {'cac_doan_da_xem': '124.3-134.5', 'ly_do_ghi': 'pause'}
+  2026-11-11 08:47:45 video_segments_flushed {'ly_do_ghi': 'hidden'}
+  2026-11-11 09:06:42 video_segments_flushed {'ly_do_ghi': 'hidden'}
+  2026-11-11 09:28:53 video_segments_flushed {'ly_do_ghi': 'hidden'}
+  2026-11-11 09:29:38 video_segments_flushed {'ly_do_ghi': 'hidden'}
+  2026-11-11 09:31:23 video_segments_flushed {'ly_do_ghi': 'hidden'}
+  2026-11-11 11:40:03 video_segments_flushed {'ly_do_ghi': 'hidden'}
+  2026-11-11 11:40:26 video_segments_flushed {'ly_do_ghi': 'hidden'}

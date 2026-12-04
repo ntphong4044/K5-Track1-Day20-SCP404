@@ -1,0 +1,530 @@
+{
+ "n1_groups": [
+  {
+   "nhom_lop": "(không ghi)",
+   "tai_khoan": 53,
+   "hoat_dong_tu_07_10": 7,
+   "tin_chat": 30,
+   "su_kien_video": 191,
+   "tin_chat_moi_nguoi_hd": 4.3
+  },
+  {
+   "nhom_lop": "2A",
+   "tai_khoan": 148,
+   "hoat_dong_tu_07_10": 0,
+   "tin_chat": 0,
+   "su_kien_video": 0,
+   "tin_chat_moi_nguoi_hd": NaN
+  },
+  {
+   "nhom_lop": "2B",
+   "tai_khoan": 148,
+   "hoat_dong_tu_07_10": 0,
+   "tin_chat": 0,
+   "su_kien_video": 0,
+   "tin_chat_moi_nguoi_hd": NaN
+  },
+  {
+   "nhom_lop": "3A",
+   "tai_khoan": 329,
+   "hoat_dong_tu_07_10": 44,
+   "tin_chat": 385,
+   "su_kien_video": 1107,
+   "tin_chat_moi_nguoi_hd": 8.8
+  },
+  {
+   "nhom_lop": "3B",
+   "tai_khoan": 328,
+   "hoat_dong_tu_07_10": 40,
+   "tin_chat": 77,
+   "su_kien_video": 1112,
+   "tin_chat_moi_nguoi_hd": 1.9
+  },
+  {
+   "nhom_lop": "AI20K Level 2",
+   "tai_khoan": 362,
+   "hoat_dong_tu_07_10": 17,
+   "tin_chat": 2,
+   "su_kien_video": 338,
+   "tin_chat_moi_nguoi_hd": 0.1
+  },
+  {
+   "nhom_lop": "AI20K Level 3-4",
+   "tai_khoan": 721,
+   "hoat_dong_tu_07_10": 487,
+   "tin_chat": 1585,
+   "su_kien_video": 43647,
+   "tin_chat_moi_nguoi_hd": 3.3
+  },
+  {
+   "nhom_lop": "dev",
+   "tai_khoan": 5,
+   "hoat_dong_tu_07_10": 3,
+   "tin_chat": 134,
+   "su_kien_video": 1278,
+   "tin_chat_moi_nguoi_hd": 44.7
+  },
+  {
+   "nhom_lop": "labcoach-k3",
+   "tai_khoan": 21,
+   "hoat_dong_tu_07_10": 0,
+   "tin_chat": 0,
+   "su_kien_video": 0,
+   "tin_chat_moi_nguoi_hd": NaN
+  }
+ ],
+ "n1": {
+  "A_bo_dev_coach_khongghi": {
+   "active": 588,
+   "pairs": 4930,
+   "complete_pct": 42.5,
+   "ai_selfwrite_users": 164,
+   "ai_selfwrite_pct": 27.9,
+   "msgs": 1636,
+   "msgs_per_active": 2.78
+  },
+  "B_bo_dev_coach_giu_khongghi": {
+   "active": 595,
+   "pairs": 4950,
+   "complete_pct": 42.3,
+   "ai_selfwrite_users": 167,
+   "ai_selfwrite_pct": 28.1,
+   "msgs": 1656,
+   "msgs_per_active": 2.78
+  },
+  "C_khong_loc": {
+   "active": 598,
+   "pairs": 5029,
+   "complete_pct": 41.9,
+   "ai_selfwrite_users": 169,
+   "ai_selfwrite_pct": 28.3,
+   "msgs": 1729,
+   "msgs_per_active": 2.89
+  }
+ },
+ "n2": {
+  "active_window": 588,
+  "active_full": 674,
+  "active_window_learning_action": 441,
+  "active_window_has_session": 588,
+  "chat_only_ever": 73,
+  "chat_only_dates": {
+   "19/09": 264,
+   "16/09": 35,
+   "17/09": 2,
+   "27/09": 1
+  },
+  "ai_pct_window": 27.9,
+  "ai_pct_full": 37.1,
+  "ai_pct_full_numer": 250,
+  "ai_pct_window_numer": 164,
+  "ai_pct_learn": 37.2
+ },
+ "n3": {
+  "pairs_opened": 4930,
+  "pairs_played": 2935,
+  "pairs_zero_play": 1995,
+  "videos_no_duration": 6,
+  "pairs_no_duration": 31,
+  "cov80_opened": 42.5,
+  "cov80_played": 71.4,
+  "n_cov80": 2095,
+  "ended_opened": 40.1,
+  "n_ended": 1977,
+  "raw80_opened": 43.4,
+  "cov90_opened": 41.2,
+  "cov50_opened": 45.8,
+  "per_open_ended": 23.1,
+  "n_open": 9626,
+  "n_end_events": 2225,
+  "ended_not_cov80": 87,
+  "ended_not_cov80_seek": 16,
+  "cov80_no_ended": 205,
+  "raw_over_100": 946,
+  "raw_ratio_max": 7.8,
+  "raw80_not_cov80": 45,
+  "persons_any_complete": 208,
+  "persons_with_pairs": 583,
+  "persons_any_complete_pct_active": 35.4,
+  "persons_any_ended": 210
+ },
+ "n4": {
+  "active_since_launch": 314,
+  "active_window": 588,
+  "accounts": 2036,
+  "openers": 113,
+  "writers": 25,
+  "rewriters": 16,
+  "write_over_post": 8.0,
+  "open_over_post": 36.0,
+  "write_over_window": 4.3,
+  "write_over_accounts": 1.2,
+  "open_over_accounts": 5.6,
+  "entries": 101,
+  "entries_rewritten": 36,
+  "writers_without_open": 0
+ },
+ "n5": {
+  "users": 588,
+  "ret_by_sessions": 55.4,
+  "n_ret_sessions": 326,
+  "ret_by_days": 67.7,
+  "n_ret_days": 398,
+  "ret_by_learn_days": 39.5,
+  "n_ret_learn_days": 232,
+  "median_sessions": 2.0,
+  "median_days": 2.0,
+  "mean_sessions": 3.2,
+  "mean_days": 3.48,
+  "users_1session_multiday": 94,
+  "users_no_session": 16,
+  "users_more_sessions_than_days": 109
+ },
+ "retention": [
+  {
+   "ky": "tuan_1",
+   "mau_so": 377,
+   "quay_lai": 130,
+   "pct": 34.5
+  },
+  {
+   "ky": "tuan_2",
+   "mau_so": 340,
+   "quay_lai": 66,
+   "pct": 19.4
+  }
+ ],
+ "retention_by_session": {
+  "mau_so": 513,
+  "quay_lai": 142,
+  "pct": 27.7
+ },
+ "activation": {
+  "mau_so": 381,
+  "activated_7d": 169,
+  "pct_7d": 44.4,
+  "activated_ever": 194,
+  "pct_ever": 50.9
+ },
+ "activation_from_created": {
+  "mau_so": 2036,
+  "activated_7d": 77,
+  "pct": 3.8
+ },
+ "north_star_weekly": [
+  {
+   "tuan": "2026-10-05",
+   "hoat_dong": 6,
+   "xem_het_1_video": 0,
+   "xem_het_va_chu_dong": 0,
+   "pct_xem_het": 0.0
+  },
+  {
+   "tuan": "2026-10-12",
+   "hoat_dong": 73,
+   "xem_het_1_video": 10,
+   "xem_het_va_chu_dong": 2,
+   "pct_xem_het": 13.7
+  },
+  {
+   "tuan": "2026-10-19",
+   "hoat_dong": 13,
+   "xem_het_1_video": 2,
+   "xem_het_va_chu_dong": 1,
+   "pct_xem_het": 15.4
+  },
+  {
+   "tuan": "2026-10-26",
+   "hoat_dong": 10,
+   "xem_het_1_video": 1,
+   "xem_het_va_chu_dong": 0,
+   "pct_xem_het": 10.0
+  },
+  {
+   "tuan": "2026-11-02",
+   "hoat_dong": 74,
+   "xem_het_1_video": 12,
+   "xem_het_va_chu_dong": 5,
+   "pct_xem_het": 16.2
+  },
+  {
+   "tuan": "2026-11-09",
+   "hoat_dong": 402,
+   "xem_het_1_video": 113,
+   "xem_het_va_chu_dong": 53,
+   "pct_xem_het": 28.1
+  },
+  {
+   "tuan": "2026-11-16",
+   "hoat_dong": 203,
+   "xem_het_1_video": 97,
+   "xem_het_va_chu_dong": 41,
+   "pct_xem_het": 47.8
+  },
+  {
+   "tuan": "2026-11-23",
+   "hoat_dong": 245,
+   "xem_het_1_video": 79,
+   "xem_het_va_chu_dong": 27,
+   "pct_xem_het": 32.2
+  }
+ ],
+ "latency": {
+  "p50": 2442.5,
+  "p90": 4731.0,
+  "n": 1636
+ },
+ "latency_weekly": {
+  "2026-10-05/2026-10-11": 5550.0,
+  "2026-10-12/2026-10-18": 5880.0,
+  "2026-10-19/2026-10-25": 5222.0,
+  "2026-11-02/2026-11-08": 3881.0,
+  "2026-11-09/2026-11-15": 4343.0,
+  "2026-11-16/2026-11-22": 4868.0,
+  "2026-11-23/2026-11-29": 4891.0,
+  "2026-11-30/2026-12-06": 7123.0
+ },
+ "ai": {
+  "msgs": 1636,
+  "tu_viet": 975,
+  "nut_slide": 423,
+  "nut_chon_sai": 103,
+  "chep_goi_y": 129,
+  "users_any": 205,
+  "users_tu_viet": 164,
+  "users_only_button": 41,
+  "pct_any": 34.9,
+  "pct_tu_viet": 27.9,
+  "replies": 167,
+  "mentions": 23,
+  "classmate_lines_shown": 9601,
+  "classmate_lines_replied": 101,
+  "classmate_reply_pct": 1.1,
+  "users_shown_classmate": 396,
+  "users_replied_classmate": 37,
+  "by_agent_shown": {
+   "Trợ giảng Snoop": 6962,
+   "Dino Thích Viết": 3119,
+   "Naveen Thinking": 2933,
+   "Ducky Hay Hỏi": 2839,
+   "Cụt Tinh Nghịch": 490
+  },
+  "suspect_copied_msgs": 0,
+  "suspect_copied_texts": 0,
+  "hour_dist": {
+   "0": 112,
+   "1": 74,
+   "2": 13,
+   "3": 4,
+   "4": 3,
+   "5": 13,
+   "6": 14,
+   "7": 14,
+   "8": 62,
+   "9": 195,
+   "10": 133,
+   "11": 100,
+   "12": 66,
+   "13": 69,
+   "14": 114,
+   "15": 93,
+   "16": 52,
+   "17": 91,
+   "18": 54,
+   "19": 42,
+   "20": 23,
+   "21": 22,
+   "22": 139,
+   "23": 134
+  }
+ },
+ "video_dropoff": {
+  "0": 0.947,
+  "20": 0.822,
+  "40": 0.787,
+  "60": 0.758,
+  "80": 0.739,
+  "100": 0.672
+ },
+ "video_dow": {
+  "Monday": 1185,
+  "Tuesday": 848,
+  "Thursday": 765,
+  "Friday": 716,
+  "Wednesday": 629,
+  "Sunday": 432,
+  "Saturday": 355
+ },
+ "notebook_events": {
+  "so_hieu_bai_opened": 485,
+  "so_hieu_bai_reviewed": 164,
+  "so_hieu_bai_nghe_lai": 56,
+  "so_hieu_bai_closed": 19,
+  "so_hieu_bai_on_tap_shown": 7,
+  "so_hieu_bai_bang_the_opened": 3,
+  "so_hieu_bai_bang_the_closed": 3,
+  "so_hieu_bai_on_tap_clicked": 1
+ },
+ "notebook_che_do": {
+  "viet": 92,
+  "on_tap": 5
+ },
+ "notebook_on_tap_answered": 6,
+ "h1": {
+  "pair_level": {
+   "False": {
+    "cap": 1290,
+    "nguoi": 274,
+    "pct": 63.0
+   },
+   "True": {
+    "cap": 1645,
+    "nguoi": 146,
+    "pct": 77.9
+   }
+  },
+  "person_median": {
+   "False": 0.0,
+   "True": 61.7
+  }
+ },
+ "h2": {
+  "viet_so": {
+   "n": 6,
+   "quay_lai": 1,
+   "pct": 16.7
+  },
+  "khong_viet": {
+   "n": 135,
+   "quay_lai": 44,
+   "pct": 32.6
+  },
+  "viet_so_va_xem_het": {
+   "n": 4,
+   "quay_lai": 1,
+   "pct": 25.0
+  },
+  "xem_het_khong_viet": {
+   "n": 91,
+   "quay_lai": 29,
+   "pct": 31.9
+  }
+ },
+ "rhythm": {
+  "dow_learn_days": {
+   "Monday": 237,
+   "Tuesday": 182,
+   "Wednesday": 171,
+   "Friday": 156,
+   "Thursday": 137,
+   "Saturday": 98,
+   "Sunday": 77
+  },
+  "hour": {
+   "0": 972,
+   "1": 349,
+   "2": 105,
+   "3": 44,
+   "4": 19,
+   "5": 86,
+   "6": 117,
+   "7": 352,
+   "8": 830,
+   "9": 1604,
+   "10": 732,
+   "11": 719,
+   "12": 650,
+   "13": 461,
+   "14": 846,
+   "15": 790,
+   "16": 609,
+   "17": 625,
+   "18": 484,
+   "19": 433,
+   "20": 310,
+   "21": 480,
+   "22": 991,
+   "23": 1377
+  },
+  "days_per_active_week_median": 1.0,
+  "days_per_active_week_mean": 1.6,
+  "share_weeks_1day": 64.7,
+  "level34_first_view_dates_by_ngay_hoc": {
+   "1": {
+    "09/11": 241,
+    "10/11": 165,
+    "12/11": 101
+   },
+   "2": {
+    "09/11": 159,
+    "10/11": 48,
+    "12/11": 47
+   },
+   "3": {
+    "10/11": 129,
+    "11/11": 111,
+    "12/11": 43
+   },
+   "4": {
+    "10/11": 123,
+    "09/11": 92,
+    "16/11": 43
+   },
+   "5": {
+    "12/11": 138,
+    "11/11": 57,
+    "13/11": 36
+   },
+   "6": {
+    "13/11": 139,
+    "12/11": 45,
+    "16/11": 37
+   },
+   "7": {
+    "14/11": 106,
+    "16/11": 56,
+    "15/11": 30
+   },
+   "8": {
+    "16/11": 212,
+    "15/11": 41,
+    "17/11": 38
+   },
+   "9": {
+    "17/11": 124,
+    "18/11": 44,
+    "16/11": 16
+   },
+   "10": {
+    "18/11": 52,
+    "19/11": 18,
+    "20/11": 8
+   },
+   "11": {
+    "19/11": 49,
+    "20/11": 21,
+    "18/11": 9
+   },
+   "12": {
+    "22/11": 20,
+    "21/11": 10,
+    "23/11": 8
+   },
+   "13": {
+    "22/11": 27,
+    "21/11": 26,
+    "24/11": 17
+   },
+   "14": {
+    "26/11": 28,
+    "27/11": 20,
+    "25/11": 15
+   },
+   "15": {
+    "26/11": 24,
+    "27/11": 24,
+    "25/11": 14
+   }
+  }
+ }
+}

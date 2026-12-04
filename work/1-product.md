@@ -40,3 +40,13 @@ Câu trả lời đó có giúp bạn hiểu không, vì sao: **Có**, vì Snoop
 - Trong `02_app_sessions.csv` (5.560 dòng từ 25/09 đến 30/11/2026 trên 611 tài khoản): xét riêng từng tuần mà người học có mở app, **trung vị (median) chỉ là 1 ngày hoạt động/tuần** (trung bình 1,75 ngày/tuần; trong tổng số 1.149 lượt tuần-tài khoản có hoạt động thì 684 lượt chỉ vào 1 ngày, 257 lượt vào 2 ngày).
 - Tính trên cả giai đoạn dữ liệu, trung vị mỗi tài khoản chỉ hoạt động **2 ngày** (54,3% tài khoản chỉ xuất hiện 1–2 ngày).
 - Lượng truy cập phân bố không đều theo ngày trong tuần: dồn nhiều nhất vào **Thứ Hai (1.175 dòng)**, **Thứ Sáu (988)** và **Thứ Ba (933)**, thấp nhất vào **Thứ Bảy (427)** và **Chủ Nhật (619)**. Tệp `04_video_events.csv` cũng có đúng quy luật này (Thứ Hai cao nhất với 11.509 sự kiện, Thứ Bảy 4.071 và Chủ Nhật 3.639 thấp nhất). *(Lưu ý: đây là số trên dữ liệu thô; ở Chặng 2 sẽ lọc tiếp các tài khoản test/UAT để kiểm tra lại).*
+
+### Kiểm lại nhịp sau khi lọc tài khoản (bổ sung ở Chặng 2)
+
+Tính lại trên **588 người học thật hoạt động 07/10–30/11** (đã bỏ `dev`, `labcoach-k3`, `(không ghi)`), chỉ đếm ngày có **hành động học** (phát video >0 giây, nhắn AI, viết sổ), không đếm ngày chỉ đăng nhập:
+- Trong mỗi tuần có học, **trung vị là 1 ngày học** (trung bình 1,6); **64,7%** tuần-người chỉ có đúng 1 ngày. Kết luận "theo đợt, không hằng ngày" vẫn đúng sau khi lọc.
+- Ngày học theo thứ: thứ Hai 237 · thứ Ba 182 · thứ Tư 171 · thứ Sáu 156 · thứ Năm 137 · thứ Bảy 98 · Chủ nhật 77 (lượt người×ngày).
+- Giờ: hai đỉnh, **22h–1h** và **8h–10h**. Người học học đêm hoặc sáng sớm, trước giờ lớp.
+- **Nội dung ngày học N được xem lần đầu vào ngày nào** (nhóm AI20K Level 3-4): ngày học 1 → 09/11, ngày học 8 → 16/11, ngày học 9 → 17/11, ngày học 10 → 18/11, ngày học 11 → 19/11, ngày học 15 → 26–27/11. **Cả lớp đi gần như mỗi ngày làm việc một ngày học**, trong khi từng người chỉ vào khoảng 1 ngày/tuần. Nghĩa là phần lớn người học **không theo kịp từng buổi**: số người mở video giảm từ 489 (ngày học 1) xuống 61 (ngày học 15).
+
+→ Giữ **nhịp đo theo tuần** cho retention (khớp với nhịp từng người). Nhưng nội dung đi theo **buổi học**, nên tỷ lệ "học trước buổi lớp" phải đo theo từng ngày học, và cần lịch buổi lớp (data chưa có).

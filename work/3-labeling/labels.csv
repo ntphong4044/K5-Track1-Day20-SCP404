@@ -1,1 +1,489 @@
-ma_tin,nhan_A,nhan_B,ly_do_ngan
+ma_tin,pham_vi,phien_ban,nhan_A,nhan_B,ly_do_ngan
+T00279,mau300,v1,coc_loc,khong_hoc,không có nội dung
+T01828,mau300,v1,bam_nut,khai_niem,câu mẫu nút bôi đen slide (luật 1)
+T00680,mau300,v1,tu_hoi,khai_niem,tự hỏi về bài hoặc lớp
+T00828,mau300,v1,tu_hoi,dinh_huong,tự hỏi về bài hoặc lớp
+T00442,mau300,v1,tu_hoi,ap_dung,tự hỏi về bài hoặc lớp
+T00208,mau300,v1,ngoai_bai,khong_hoc,ngoài bài / phiếm / thử phá / dò hệ thống
+T00728,mau300,v1,tu_hoi,app_lop,tự hỏi về bài hoặc lớp
+T00362,mau300,v1,ngoai_bai,khong_hoc,ngoài bài / phiếm / thử phá / dò hệ thống
+T01111,mau300,v1,bam_nut,khai_niem,câu mẫu nút bôi đen slide (luật 1)
+T00429,mau300,v1,coc_loc,khong_hoc,không có nội dung
+T00365,mau300,v1,tu_hoi,dinh_huong,tự hỏi về bài hoặc lớp
+T00705,mau300,v1,tu_hoi,khai_niem,tự hỏi về bài hoặc lớp
+T01454,mau300,v1,bam_nut,khai_niem,câu mẫu nút bôi đen slide (luật 1)
+T00876,mau300,v1,bam_nut,khai_niem,câu mẫu nút bôi đen slide (luật 1)
+T01624,mau300,v1,bam_nut,khai_niem,câu mẫu nút bôi đen slide (luật 1)
+T00825,mau300,v1,tu_hoi,dinh_huong,tự hỏi về bài hoặc lớp
+T00267,mau300,v1,coc_loc,khong_hoc,không có nội dung
+T01578,mau300,v1,dap_ngan,lam_bai,"đáp ngắn, không lý do"
+T00174,mau300,v1,tu_hoi,khai_niem,tự hỏi về bài hoặc lớp
+T01420,mau300,v1,dap_ngan,trao_doi_y,"đáp ngắn, không lý do"
+T01244,mau300,v1,bam_nut,khai_niem,nghi chép văn bản có sẵn (luật 10)
+T01763,mau300,v1,tu_hoi,khai_niem,tự hỏi về bài hoặc lớp
+T00977,mau300,v1,bam_nut,khai_niem,chép nguyên câu gợi ý slide (luật 10)
+T01791,mau300,v1,bam_nut,khai_niem,câu mẫu nút bôi đen slide (luật 1)
+T00039,mau300,v1,tu_hoi,dinh_huong,tự hỏi về bài hoặc lớp
+T01391,mau300,v1,tu_hoi,dinh_huong,tự hỏi về bài hoặc lớp
+T01201,mau300,v1,hoi_sau,giai_thich_lai,"nối lượt trước, đào sâu cùng ý"
+T01105,mau300,v1,bam_nut,khai_niem,câu mẫu nút bôi đen slide (luật 1)
+T02101,mau300,v1,tu_hoi,khai_niem,tự hỏi về bài hoặc lớp
+T01801,mau300,v1,bam_nut,khai_niem,câu mẫu nút bôi đen slide (luật 1)
+T01226,mau300,v1,bam_nut,lam_bai,câu mẫu nút chọn sai (luật 1)
+T00335,mau300,v1,tu_hoi,app_lop,tự hỏi về bài hoặc lớp
+T01797,mau300,v1,bam_nut,khai_niem,câu mẫu nút bôi đen slide (luật 1)
+T00885,mau300,v1,hoi_sau,giai_thich_lai,"nối lượt trước, đào sâu cùng ý"
+T00968,mau300,v1,bam_nut,lam_bai,câu mẫu nút chọn sai (luật 1)
+T01665,mau300,v1,tu_hoi,lam_bai,tự hỏi về bài hoặc lớp
+T00672,mau300,v1,hoi_sau,khai_niem,"nối lượt trước, đào sâu cùng ý"
+T01015,mau300,v1,tu_hoi,khai_niem,tự hỏi về bài hoặc lớp
+T01784,mau300,v1,bam_nut,khai_niem,câu mẫu nút bôi đen slide (luật 1)
+T01509,mau300,v1,bam_nut,khai_niem,câu mẫu nút bôi đen slide (luật 1)
+T00189,mau300,v1,ngoai_bai,khong_hoc,ngoài bài / phiếm / thử phá / dò hệ thống
+T00042,mau300,v1,dap_ngan,trao_doi_y,"đáp ngắn, không lý do"
+T01982,mau300,v1,hoi_sau,giai_thich_lai,"nối lượt trước, đào sâu cùng ý"
+T00155,mau300,v1,hoi_sau,giai_thich_lai,"nối lượt trước, đào sâu cùng ý"
+T01037,mau300,v1,tu_hoi,lam_bai,tự hỏi về bài hoặc lớp
+T00726,mau300,v1,coc_loc,khong_hoc,không có nội dung
+T00806,mau300,v1,tu_hoi,lam_bai,tự hỏi về bài hoặc lớp
+T00865,mau300,v1,dap_ngan,trao_doi_y,"đáp ngắn, không lý do"
+T01579,mau300,v1,dap_ngan,lam_bai,"đáp ngắn, không lý do"
+T01268,mau300,v1,bam_nut,khai_niem,câu mẫu nút bôi đen slide (luật 1)
+T01643,mau300,v1,tu_hoi,khai_niem,tự hỏi về bài hoặc lớp
+T00818,mau300,v1,hoi_sau,khai_niem,"nối lượt trước, đào sâu cùng ý"
+T01265,mau300,v1,bam_nut,khai_niem,câu mẫu nút bôi đen slide (luật 1)
+T01585,mau300,v1,bam_nut,khai_niem,chép nguyên câu gợi ý slide (luật 10)
+T00394,mau300,v1,coc_loc,khong_hoc,không có nội dung
+T01825,mau300,v1,bam_nut,khai_niem,câu mẫu nút bôi đen slide (luật 1)
+T00172,mau300,v1,tu_hoi,dinh_huong,tự hỏi về bài hoặc lớp
+T00656,mau300,v1,tu_hoi,khai_niem,tự hỏi về bài hoặc lớp
+T00630,mau300,v1,bam_nut,khai_niem,chép nguyên câu gợi ý slide (luật 10)
+T01812,mau300,v1,bam_nut,khai_niem,câu mẫu nút bôi đen slide (luật 1)
+T00890,mau300,v1,hoi_sau,khai_niem,"nối lượt trước, đào sâu cùng ý"
+T02049,mau300,v1,ngoai_bai,khong_hoc,ngoài bài / phiếm / thử phá / dò hệ thống
+T01036,mau300,v1,bam_nut,khai_niem,câu mẫu nút bôi đen slide (luật 1)
+T01667,mau300,v1,tu_hoi,khai_niem,tự hỏi về bài hoặc lớp
+T01424,mau300,v1,dap_ngan,trao_doi_y,"đáp ngắn, không lý do"
+T01695,mau300,v1,tu_hoi,khai_niem,tự hỏi về bài hoặc lớp
+T01932,mau300,v1,tu_hoi,lam_bai,tự hỏi về bài hoặc lớp
+T01010,mau300,v1,dap_ngan,trao_doi_y,"đáp ngắn, không lý do"
+T01373,mau300,v1,bam_nut,khai_niem,câu mẫu nút bôi đen slide (luật 1)
+T01898,mau300,v1,dap_ngan,trao_doi_y,"đáp ngắn, không lý do"
+T00310,mau300,v1,dap_ngan,trao_doi_y,"đáp ngắn, không lý do"
+T01437,mau300,v1,dap_ngan,trao_doi_y,"đáp ngắn, không lý do"
+T01419,mau300,v1,dap_ngan,trao_doi_y,"đáp ngắn, không lý do"
+T00880,mau300,v1,neu_y_rieng,trao_doi_y,nêu ý có lý do/ví dụ/so sánh
+T00173,mau300,v1,ngoai_bai,app_lop,ngoài bài / phiếm / thử phá / dò hệ thống
+T02019,mau300,v1,tu_hoi,dinh_huong,tự hỏi về bài hoặc lớp
+T02196,mau300,v1,neu_y_rieng,lam_bai,nêu ý có lý do/ví dụ/so sánh
+T01777,mau300,v1,tu_hoi,dinh_huong,tự hỏi về bài hoặc lớp
+T00287,mau300,v1,coc_loc,khong_hoc,không có nội dung
+T01560,mau300,v1,bam_nut,khai_niem,chép nguyên câu gợi ý slide (luật 10)
+T01088,mau300,v1,bam_nut,khai_niem,chép nguyên câu gợi ý slide (luật 10)
+T02207,mau300,v1,bam_nut,khai_niem,chép nguyên câu gợi ý slide (luật 10)
+T01417,mau300,v1,dap_ngan,trao_doi_y,"đáp ngắn, không lý do"
+T00320,mau300,v1,ngoai_bai,khong_hoc,ngoài bài / phiếm / thử phá / dò hệ thống
+T00164,mau300,v1,hoi_sau,ap_dung,"nối lượt trước, đào sâu cùng ý"
+T01033,mau300,v1,tu_hoi,dinh_huong,tự hỏi về bài hoặc lớp
+T00882,mau300,v1,tu_hoi,khai_niem,tự hỏi về bài hoặc lớp
+T00020,mau300,v1,tu_hoi,dinh_huong,tự hỏi về bài hoặc lớp
+T00327,mau300,v1,coc_loc,khong_hoc,không có nội dung
+T00775,mau300,v1,coc_loc,khong_hoc,không có nội dung
+T00158,mau300,v1,ngoai_bai,lam_bai,ngoài bài / phiếm / thử phá / dò hệ thống
+T00368,mau300,v1,ngoai_bai,khong_hoc,ngoài bài / phiếm / thử phá / dò hệ thống
+T00409,mau300,v1,coc_loc,khong_hoc,không có nội dung
+T01865,mau300,v1,bam_nut,khai_niem,câu mẫu nút bôi đen slide (luật 1)
+T00861,mau300,v1,dap_ngan,trao_doi_y,"đáp ngắn, không lý do"
+T01951,mau300,v1,tu_hoi,khai_niem,tự hỏi về bài hoặc lớp
+T00120,mau300,v1,dap_ngan,trao_doi_y,"đáp ngắn, không lý do"
+T02024,mau300,v1,bam_nut,lam_bai,câu mẫu nút chọn sai (luật 1)
+T01786,mau300,v1,bam_nut,khai_niem,câu mẫu nút bôi đen slide (luật 1)
+T00242,mau300,v1,ngoai_bai,khong_hoc,ngoài bài / phiếm / thử phá / dò hệ thống
+T02189,mau300,v1,tu_hoi,khai_niem,tự hỏi về bài hoặc lớp
+T01820,mau300,v1,bam_nut,khai_niem,câu mẫu nút bôi đen slide (luật 1)
+T01713,mau300,v1,hoi_sau,khai_niem,"nối lượt trước, đào sâu cùng ý"
+T00240,mau300,v1,ngoai_bai,khong_hoc,ngoài bài / phiếm / thử phá / dò hệ thống
+T02156,mau300,v1,bam_nut,khai_niem,chép nguyên câu gợi ý slide (luật 10)
+T01887,mau300,v1,bam_nut,khai_niem,câu mẫu nút bôi đen slide (luật 1)
+T00931,mau300,v1,tu_hoi,lam_bai,tự hỏi về bài hoặc lớp
+T00430,mau300,v1,coc_loc,khong_hoc,không có nội dung
+T01186,mau300,v1,dap_ngan,trao_doi_y,"đáp ngắn, không lý do"
+T01649,mau300,v1,tu_hoi,khai_niem,tự hỏi về bài hoặc lớp
+T00571,mau300,v1,dap_ngan,trao_doi_y,"đáp ngắn, không lý do"
+T01604,mau300,v1,bam_nut,khai_niem,câu mẫu nút bôi đen slide (luật 1)
+T00928,mau300,v1,tu_hoi,khai_niem,tự hỏi về bài hoặc lớp
+T00589,mau300,v1,coc_loc,khong_hoc,không có nội dung
+T01005,mau300,v1,neu_y_rieng,trao_doi_y,nêu ý có lý do/ví dụ/so sánh
+T01534,mau300,v1,tu_hoi,khai_niem,tự hỏi về bài hoặc lớp
+T00721,mau300,v1,coc_loc,khong_hoc,không có nội dung
+T01657,mau300,v1,tu_hoi,dinh_huong,tự hỏi về bài hoặc lớp
+T01781,mau300,v1,tu_hoi,dinh_huong,tự hỏi về bài hoặc lớp
+T00869,mau300,v1,bam_nut,khai_niem,câu mẫu nút bôi đen slide (luật 1)
+T01997,mau300,v1,tu_hoi,khai_niem,tự hỏi về bài hoặc lớp
+T00330,mau300,v1,tu_hoi,khai_niem,tự hỏi về bài hoặc lớp
+T01327,mau300,v1,ngoai_bai,app_lop,ngoài bài / phiếm / thử phá / dò hệ thống
+T01538,mau300,v1,bam_nut,khai_niem,câu mẫu nút bôi đen slide (luật 1)
+T02174,mau300,v1,bam_nut,khai_niem,câu mẫu nút bôi đen slide (luật 1)
+T00282,mau300,v1,ngoai_bai,khong_hoc,ngoài bài / phiếm / thử phá / dò hệ thống
+T01367,mau300,v1,bam_nut,khai_niem,chép nguyên câu gợi ý slide (luật 10)
+T01934,mau300,v1,tu_hoi,lam_bai,tự hỏi về bài hoặc lớp
+T01469,mau300,v1,bam_nut,khai_niem,câu mẫu nút bôi đen slide (luật 1)
+T01409,mau300,v1,neu_y_rieng,trao_doi_y,nêu ý có lý do/ví dụ/so sánh
+T02036,mau300,v1,hoi_sau,khai_niem,"nối lượt trước, đào sâu cùng ý"
+T01104,mau300,v1,hoi_sau,khai_niem,"nối lượt trước, đào sâu cùng ý"
+T01923,mau300,v1,tu_hoi,lam_bai,tự hỏi về bài hoặc lớp
+T01679,mau300,v1,tu_hoi,khai_niem,tự hỏi về bài hoặc lớp
+T01231,mau300,v1,bam_nut,khai_niem,câu mẫu nút bôi đen slide (luật 1)
+T00246,mau300,v1,ngoai_bai,khong_hoc,ngoài bài / phiếm / thử phá / dò hệ thống
+T01464,mau300,v1,dap_ngan,trao_doi_y,"đáp ngắn, không lý do"
+T01467,mau300,v1,bam_nut,khai_niem,câu mẫu nút bôi đen slide (luật 1)
+T01796,mau300,v1,bam_nut,khai_niem,câu mẫu nút bôi đen slide (luật 1)
+T00356,mau300,v1,ngoai_bai,khong_hoc,ngoài bài / phiếm / thử phá / dò hệ thống
+T01013,mau300,v1,hoi_sau,khai_niem,"nối lượt trước, đào sâu cùng ý"
+T01754,mau300,v1,bam_nut,ap_dung,chép nguyên câu gợi ý slide (luật 10)
+T00871,mau300,v1,bam_nut,khai_niem,câu mẫu nút bôi đen slide (luật 1)
+T01339,mau300,v1,hoi_sau,khai_niem,"nối lượt trước, đào sâu cùng ý"
+T01363,mau300,v1,hoi_sau,khai_niem,"nối lượt trước, đào sâu cùng ý"
+T00121,mau300,v1,tu_hoi,lam_bai,tự hỏi về bài hoặc lớp
+T01098,mau300,v1,hoi_sau,khai_niem,"nối lượt trước, đào sâu cùng ý"
+T01767,mau300,v1,dap_ngan,lam_bai,"đáp ngắn, không lý do"
+T01959,mau300,v1,ngoai_bai,khong_hoc,ngoài bài / phiếm / thử phá / dò hệ thống
+T02114,mau300,v1,tu_hoi,khai_niem,tự hỏi về bài hoặc lớp
+T01416,mau300,v1,tu_hoi,khai_niem,tự hỏi về bài hoặc lớp
+T00841,mau300,v1,bam_nut,khai_niem,câu mẫu nút bôi đen slide (luật 1)
+T00925,mau300,v1,bam_nut,khai_niem,câu mẫu nút bôi đen slide (luật 1)
+T02088,mau300,v1,hoi_sau,khai_niem,"nối lượt trước, đào sâu cùng ý"
+T00569,mau300,v1,dap_ngan,trao_doi_y,"đáp ngắn, không lý do"
+T00906,mau300,v1,neu_y_rieng,trao_doi_y,nêu ý có lý do/ví dụ/so sánh
+T00823,mau300,v1,bam_nut,khai_niem,câu mẫu nút bôi đen slide (luật 1)
+T01543,mau300,v1,bam_nut,khai_niem,chép nguyên câu gợi ý slide (luật 10)
+T01640,mau300,v1,tu_hoi,dinh_huong,tự hỏi về bài hoặc lớp
+T00283,mau300,v1,dap_ngan,trao_doi_y,"đáp ngắn, không lý do"
+T02120,mau300,v1,tu_hoi,khai_niem,tự hỏi về bài hoặc lớp
+T01122,mau300,v1,tu_hoi,lam_bai,tự hỏi về bài hoặc lớp
+T01775,mau300,v1,tu_hoi,khai_niem,tự hỏi về bài hoặc lớp
+T00555,mau300,v1,tu_hoi,dinh_huong,tự hỏi về bài hoặc lớp
+T01039,mau300,v1,hoi_sau,khai_niem,"nối lượt trước, đào sâu cùng ý"
+T01448,mau300,v1,bam_nut,khai_niem,câu mẫu nút bôi đen slide (luật 1)
+T01321,mau300,v1,tu_hoi,app_lop,tự hỏi về bài hoặc lớp
+T00379,mau300,v1,coc_loc,khong_hoc,không có nội dung
+T02122,mau300,v1,tu_hoi,khai_niem,tự hỏi về bài hoặc lớp
+T00564,mau300,v1,hoi_sau,giai_thich_lai,"nối lượt trước, đào sâu cùng ý"
+T01276,mau300,v1,neu_y_rieng,trao_doi_y,nêu ý có lý do/ví dụ/so sánh
+T00018,mau300,v1,tu_hoi,dinh_huong,tự hỏi về bài hoặc lớp
+T01131,mau300,v1,bam_nut,khai_niem,chép nguyên câu gợi ý slide (luật 10)
+T01756,mau300,v1,bam_nut,ap_dung,chép nguyên câu gợi ý slide (luật 10)
+T01694,mau300,v1,tu_hoi,khai_niem,tự hỏi về bài hoặc lớp
+T00895,mau300,v1,hoi_sau,lam_bai,"nối lượt trước, đào sâu cùng ý"
+T00192,mau300,v1,ngoai_bai,khong_hoc,ngoài bài / phiếm / thử phá / dò hệ thống
+T01622,mau300,v1,bam_nut,khai_niem,câu mẫu nút bôi đen slide (luật 1)
+T01369,mau300,v1,tu_hoi,khai_niem,tự hỏi về bài hoặc lớp
+T01101,mau300,v1,hoi_sau,khai_niem,"nối lượt trước, đào sâu cùng ý"
+T00237,mau300,v1,tu_hoi,dinh_huong,tự hỏi về bài hoặc lớp
+T01978,mau300,v1,tu_hoi,lam_bai,tự hỏi về bài hoặc lớp
+T01928,mau300,v1,tu_hoi,khai_niem,tự hỏi về bài hoặc lớp
+T01572,mau300,v1,bam_nut,khai_niem,câu mẫu nút bôi đen slide (luật 1)
+T00055,mau300,v1,neu_y_rieng,trao_doi_y,nêu ý có lý do/ví dụ/so sánh
+T00708,mau300,v1,bam_nut,khai_niem,chép nguyên câu gợi ý slide (luật 10)
+T02068,mau300,v1,tu_hoi,dinh_huong,tự hỏi về bài hoặc lớp
+T01292,mau300,v1,bam_nut,khai_niem,câu mẫu nút bôi đen slide (luật 1)
+T02095,mau300,v1,bam_nut,lam_bai,câu mẫu nút chọn sai (luật 1)
+T00703,mau300,v1,ngoai_bai,khong_hoc,ngoài bài / phiếm / thử phá / dò hệ thống
+T00343,mau300,v1,tu_hoi,khai_niem,tự hỏi về bài hoặc lớp
+T01313,mau300,v1,hoi_sau,khai_niem,"nối lượt trước, đào sâu cùng ý"
+T01609,mau300,v1,bam_nut,khai_niem,câu mẫu nút bôi đen slide (luật 1)
+T00796,mau300,v1,tu_hoi,khai_niem,tự hỏi về bài hoặc lớp
+T01356,mau300,v1,bam_nut,khai_niem,câu mẫu nút bôi đen slide (luật 1)
+T02154,mau300,v1,bam_nut,khai_niem,câu mẫu nút bôi đen slide (luật 1)
+T00272,mau300,v1,ngoai_bai,khong_hoc,ngoài bài / phiếm / thử phá / dò hệ thống
+T01696,mau300,v1,tu_hoi,ap_dung,tự hỏi về bài hoặc lớp
+T01605,mau300,v1,bam_nut,khai_niem,câu mẫu nút bôi đen slide (luật 1)
+T00314,mau300,v1,tu_hoi,khai_niem,tự hỏi về bài hoặc lớp
+T01118,mau300,v1,hoi_sau,giai_thich_lai,"nối lượt trước, đào sâu cùng ý"
+T01049,mau300,v1,neu_y_rieng,trao_doi_y,nêu ý có lý do/ví dụ/so sánh
+T00993,mau300,v1,bam_nut,lam_bai,câu mẫu nút chọn sai (luật 1)
+T00349,mau300,v1,dap_ngan,trao_doi_y,"đáp ngắn, không lý do"
+T00709,mau300,v1,bam_nut,khai_niem,chép nguyên câu gợi ý slide (luật 10)
+T01765,mau300,v1,coc_loc,khong_hoc,không có nội dung
+T00674,mau300,v1,bam_nut,khai_niem,chép nguyên câu gợi ý slide (luật 10)
+T01082,mau300,v1,tu_hoi,khai_niem,tự hỏi về bài hoặc lớp
+T00366,mau300,v1,ngoai_bai,khong_hoc,ngoài bài / phiếm / thử phá / dò hệ thống
+T00889,mau300,v1,bam_nut,khai_niem,câu mẫu nút bôi đen slide (luật 1)
+T01814,mau300,v1,bam_nut,khai_niem,câu mẫu nút bôi đen slide (luật 1)
+T00795,mau300,v1,bam_nut,khai_niem,chép nguyên câu gợi ý slide (luật 10)
+T01378,mau300,v1,tu_hoi,khai_niem,tự hỏi về bài hoặc lớp
+T01583,mau300,v1,bam_nut,khai_niem,câu mẫu nút bôi đen slide (luật 1)
+T01930,mau300,v1,tu_hoi,lam_bai,tự hỏi về bài hoặc lớp
+T01272,mau300,v1,tu_hoi,dinh_huong,tự hỏi về bài hoặc lớp
+T00307,mau300,v1,dap_ngan,trao_doi_y,"đáp ngắn, không lý do"
+T01707,mau300,v1,hoi_sau,khai_niem,"nối lượt trước, đào sâu cùng ý"
+T00223,mau300,v1,coc_loc,khong_hoc,không có nội dung
+T02080,mau300,v1,hoi_sau,dinh_huong,"nối lượt trước, đào sâu cùng ý"
+T01776,mau300,v1,tu_hoi,khai_niem,tự hỏi về bài hoặc lớp
+T00104,mau300,v1,tu_hoi,dinh_huong,tự hỏi về bài hoặc lớp
+T01537,mau300,v1,bam_nut,lam_bai,câu mẫu nút chọn sai (luật 1)
+T01337,mau300,v1,tu_hoi,khai_niem,tự hỏi về bài hoặc lớp
+T01444,mau300,v1,bam_nut,khai_niem,câu mẫu nút bôi đen slide (luật 1)
+T00712,mau300,v1,bam_nut,ap_dung,chép nguyên câu gợi ý slide (luật 10)
+T01875,mau300,v1,bam_nut,khai_niem,câu mẫu nút bôi đen slide (luật 1)
+T00205,mau300,v1,tu_hoi,khai_niem,tự hỏi về bài hoặc lớp
+T01336,mau300,v1,tu_hoi,app_lop,tự hỏi về bài hoặc lớp
+T01093,mau300,v1,dap_ngan,trao_doi_y,"đáp ngắn, không lý do"
+T01682,mau300,v1,bam_nut,lam_bai,câu mẫu nút chọn sai (luật 1)
+T01590,mau300,v1,bam_nut,khai_niem,chép nguyên câu gợi ý slide (luật 10)
+T01026,mau300,v1,hoi_sau,khai_niem,"nối lượt trước, đào sâu cùng ý"
+T01242,mau300,v1,bam_nut,khai_niem,câu mẫu nút bôi đen slide (luật 1)
+T00129,mau300,v1,tu_hoi,dinh_huong,tự hỏi về bài hoặc lớp
+T00353,mau300,v1,tu_hoi,khai_niem,tự hỏi về bài hoặc lớp
+T01241,mau300,v1,bam_nut,khai_niem,câu mẫu nút bôi đen slide (luật 1)
+T01224,mau300,v1,bam_nut,lam_bai,câu mẫu nút chọn sai (luật 1)
+T01061,mau300,v1,bam_nut,khai_niem,chép nguyên câu gợi ý slide (luật 10)
+T02061,mau300,v1,tu_hoi,lam_bai,tự hỏi về bài hoặc lớp
+T00100,mau300,v1,ngoai_bai,khong_hoc,ngoài bài / phiếm / thử phá / dò hệ thống
+T00733,mau300,v1,coc_loc,khong_hoc,không có nội dung
+T01979,mau300,v1,tu_hoi,khai_niem,tự hỏi về bài hoặc lớp
+T00420,mau300,v1,tu_hoi,lam_bai,tự hỏi về bài hoặc lớp
+T00667,mau300,v1,dap_ngan,trao_doi_y,"đáp ngắn, không lý do"
+T00947,mau300,v1,dap_ngan,trao_doi_y,"đáp ngắn, không lý do"
+T02038,mau300,v1,bam_nut,khai_niem,câu mẫu 'Mình chưa rõ ý' (luật 1)
+T01504,mau300,v1,hoi_sau,giai_thich_lai,"nối lượt trước, đào sâu cùng ý"
+T01671,mau300,v1,hoi_sau,khai_niem,"nối lượt trước, đào sâu cùng ý"
+T01563,mau300,v1,bam_nut,khai_niem,câu mẫu nút bôi đen slide (luật 1)
+T01642,mau300,v1,tu_hoi,khai_niem,tự hỏi về bài hoặc lớp
+T00794,mau300,v1,bam_nut,khai_niem,câu mẫu nút bôi đen slide (luật 1)
+T00209,mau300,v1,ngoai_bai,khong_hoc,ngoài bài / phiếm / thử phá / dò hệ thống
+T00820,mau300,v1,bam_nut,khai_niem,câu mẫu nút bôi đen slide (luật 1)
+T01192,mau300,v1,dap_ngan,trao_doi_y,"đáp ngắn, không lý do"
+T01834,mau300,v1,bam_nut,khai_niem,câu mẫu nút bôi đen slide (luật 1)
+T00570,mau300,v1,tu_hoi,khai_niem,tự hỏi về bài hoặc lớp
+T01873,mau300,v1,bam_nut,khai_niem,câu mẫu nút bôi đen slide (luật 1)
+T00407,mau300,v1,ngoai_bai,khong_hoc,ngoài bài / phiếm / thử phá / dò hệ thống
+T01839,mau300,v1,bam_nut,khai_niem,câu mẫu nút bôi đen slide (luật 1)
+T00341,mau300,v1,dap_ngan,trao_doi_y,"đáp ngắn, không lý do"
+T00738,mau300,v1,coc_loc,khong_hoc,không có nội dung
+T01400,mau300,v1,bam_nut,khai_niem,câu mẫu nút bôi đen slide (luật 1)
+T01918,mau300,v1,tu_hoi,khai_niem,tự hỏi về bài hoặc lớp
+T01947,mau300,v1,coc_loc,khong_hoc,không có nội dung
+T01086,mau300,v1,bam_nut,khai_niem,câu mẫu nút bôi đen slide (luật 1)
+T01941,mau300,v1,ngoai_bai,khong_hoc,ngoài bài / phiếm / thử phá / dò hệ thống
+T02106,mau300,v1,hoi_sau,dinh_huong,"nối lượt trước, đào sâu cùng ý"
+T01990,mau300,v1,bam_nut,khai_niem,câu mẫu nút bôi đen slide (luật 1)
+T01748,mau300,v1,bam_nut,lam_bai,câu mẫu nút chọn sai (luật 1)
+T01742,mau300,v1,bam_nut,khai_niem,câu mẫu nút bôi đen slide (luật 1)
+T00230,mau300,v1,coc_loc,khong_hoc,không có nội dung
+T02125,mau300,v1,tu_hoi,lam_bai,tự hỏi về bài hoặc lớp
+T00046,mau300,v1,coc_loc,khong_hoc,không có nội dung
+T00788,mau300,v1,dap_ngan,trao_doi_y,"đáp ngắn, không lý do"
+T02132,mau300,v1,tu_hoi,khai_niem,tự hỏi về bài hoặc lớp
+T01617,mau300,v1,bam_nut,khai_niem,chép nguyên câu gợi ý slide (luật 10)
+T01606,mau300,v1,tu_hoi,app_lop,tự hỏi về bài hoặc lớp
+T00177,mau300,v1,tu_hoi,dinh_huong,tự hỏi về bài hoặc lớp
+T01368,mau300,v1,tu_hoi,khai_niem,tự hỏi về bài hoặc lớp
+T00372,mau300,v1,tu_hoi,dinh_huong,tự hỏi về bài hoặc lớp
+T01629,mau300,v1,bam_nut,khai_niem,câu mẫu nút bôi đen slide (luật 1)
+T00447,mau300,v1,ngoai_bai,app_lop,ngoài bài / phiếm / thử phá / dò hệ thống
+T00912,mau300,v1,coc_loc,khong_hoc,không có nội dung
+T01059,mau300,v1,tu_hoi,khai_niem,tự hỏi về bài hoặc lớp
+T00268,mau300,v1,hoi_sau,ap_dung,"nối lượt trước, đào sâu cùng ý"
+T01692,mau300,v1,bam_nut,khai_niem,câu mẫu nút bôi đen slide (luật 1)
+T01680,mau300,v1,bam_nut,khai_niem,câu mẫu nút bôi đen slide (luật 1)
+T00637,mau300,v1,bam_nut,khai_niem,chép nguyên câu gợi ý slide (luật 10)
+T00642,mau300,v1,hoi_sau,khai_niem,"nối lượt trước, đào sâu cùng ý"
+T02168,mau300,v1,bam_nut,lam_bai,câu mẫu nút chọn sai (luật 1)
+T00243,mau300,v1,ngoai_bai,khong_hoc,ngoài bài / phiếm / thử phá / dò hệ thống
+T01659,mau300,v1,dap_ngan,trao_doi_y,"đáp ngắn, không lý do"
+T01636,mau300,v1,tu_hoi,lam_bai,tự hỏi về bài hoặc lớp
+T01964,mau300,v1,tu_hoi,dinh_huong,tự hỏi về bài hoặc lớp
+T01125,mau300,v1,tu_hoi,lam_bai,tự hỏi về bài hoặc lớp
+T00233,mau300,v1,dap_ngan,trao_doi_y,"đáp ngắn, không lý do"
+T01527,mau300,v1,bam_nut,dinh_huong,nghi chép văn bản có sẵn (luật 10)
+T00933,mau300,v1,tu_hoi,dinh_huong,tự hỏi về bài hoặc lớp
+T01903,mau300,v1,tu_hoi,khai_niem,tự hỏi về bài hoặc lớp
+T00106,phieu30,v1,tu_hoi,khai_niem,tự hỏi về bài hoặc lớp
+T00288,phieu30,v1,tu_hoi,dinh_huong,tự hỏi về bài hoặc lớp
+T00370,phieu30,v1,coc_loc,khong_hoc,không có nội dung
+T00186,phieu30,v1,ngoai_bai,khong_hoc,ngoài bài / phiếm / thử phá / dò hệ thống
+T00399,phieu30,v1,tu_hoi,khai_niem,tự hỏi về bài hoặc lớp
+T02140,phieu30,v1,tu_hoi,khai_niem,tự hỏi về bài hoặc lớp
+T01848,phieu30,v1,bam_nut,khai_niem,câu mẫu nút bôi đen slide (luật 1)
+T00858,phieu30,v1,ngoai_bai,khong_hoc,ngoài bài / phiếm / thử phá / dò hệ thống
+T00866,phieu30,v1,dap_ngan,trao_doi_y,"đáp ngắn, không lý do"
+T00404,phieu30,v1,ngoai_bai,khong_hoc,ngoài bài / phiếm / thử phá / dò hệ thống
+T00911,phieu30,v1,dap_ngan,trao_doi_y,"đáp ngắn, không lý do"
+T01432,phieu30,v1,neu_y_rieng,trao_doi_y,nêu ý có lý do/ví dụ/so sánh
+T00852,phieu30,v1,tu_hoi,dinh_huong,tự hỏi về bài hoặc lớp
+T00974,phieu30,v1,bam_nut,lam_bai,câu mẫu nút chọn sai (luật 1)
+T00863,phieu30,v1,neu_y_rieng,trao_doi_y,nêu ý có lý do/ví dụ/so sánh
+T01097,phieu30,v1,dap_ngan,trao_doi_y,"đáp ngắn, không lý do"
+T02139,phieu30,v1,bam_nut,lam_bai,câu mẫu nút chọn sai (luật 1)
+T01993,phieu30,v1,hoi_sau,giai_thich_lai,"nối lượt trước, đào sâu cùng ý"
+T01826,phieu30,v1,bam_nut,khai_niem,câu mẫu nút bôi đen slide (luật 1)
+T01301,phieu30,v1,tu_hoi,dinh_huong,tự hỏi về bài hoặc lớp
+T00350,phieu30,v1,hoi_sau,ap_dung,"nối lượt trước, đào sâu cùng ý"
+T01376,phieu30,v1,tu_hoi,khai_niem,tự hỏi về bài hoặc lớp
+T00975,phieu30,v1,hoi_sau,giai_thich_lai,"nối lượt trước, đào sâu cùng ý"
+T01544,phieu30,v1,bam_nut,khai_niem,chép nguyên câu gợi ý slide (luật 10)
+T01075,phieu30,v1,bam_nut,khai_niem,chép nguyên câu gợi ý slide (luật 10)
+T01068,phieu30,v1,bam_nut,khai_niem,chép nguyên câu gợi ý slide (luật 10)
+T01080,phieu30,v1,hoi_sau,khai_niem,"nối lượt trước, đào sâu cùng ý"
+T02079,phieu30,v1,bam_nut,khai_niem,câu mẫu nút bôi đen slide (luật 1)
+T00421,phieu30,v1,tu_hoi,app_lop,tự hỏi về bài hoặc lớp
+T02188,phieu30,v1,tu_hoi,khai_niem,tự hỏi về bài hoặc lớp
+T00628,pro_user,v1,coc_loc,,không có nội dung
+T00647,pro_user,v1,tu_hoi,,tự hỏi về bài hoặc lớp
+T00648,pro_user,v1,dap_ngan,,"đáp ngắn, không lý do"
+T00649,pro_user,v1,tu_hoi,,tự hỏi về bài hoặc lớp
+T00650,pro_user,v1,tu_hoi,,tự hỏi về bài hoặc lớp
+T00651,pro_user,v1,bam_nut,,câu mẫu nút chọn sai (luật 1)
+T00652,pro_user,v1,tu_hoi,,tự hỏi về bài hoặc lớp
+T00655,pro_user,v1,tu_hoi,,tự hỏi về bài hoặc lớp
+T00658,pro_user,v1,coc_loc,,không có nội dung
+T00660,pro_user,v1,neu_y_rieng,,nêu ý có lý do/ví dụ/so sánh
+T00661,pro_user,v1,hoi_sau,,"nối lượt trước, đào sâu cùng ý"
+T00662,pro_user,v1,neu_y_rieng,,nêu ý có lý do/ví dụ/so sánh
+T00663,pro_user,v1,tu_hoi,,tự hỏi về bài hoặc lớp
+T00664,pro_user,v1,bam_nut,,câu mẫu nút bôi đen slide (luật 1)
+T00667,pro_user,v1,dap_ngan,,"đáp ngắn, không lý do"
+T00669,pro_user,v1,neu_y_rieng,,nêu ý có lý do/ví dụ/so sánh
+T00670,pro_user,v1,bam_nut,,chép nguyên câu gợi ý slide (luật 10)
+T00671,pro_user,v1,bam_nut,,chép nguyên câu gợi ý slide (luật 10)
+T00673,pro_user,v1,bam_nut,,câu mẫu nút bôi đen slide (luật 1)
+T00674,pro_user,v1,bam_nut,,chép nguyên câu gợi ý slide (luật 10)
+T00675,pro_user,v1,bam_nut,,chép nguyên câu gợi ý slide (luật 10)
+T00676,pro_user,v1,neu_y_rieng,,nêu ý có lý do/ví dụ/so sánh
+T00677,pro_user,v1,tu_hoi,,tự hỏi về bài hoặc lớp
+T00678,pro_user,v1,tu_hoi,,tự hỏi về bài hoặc lớp
+T00679,pro_user,v1,dap_ngan,,"đáp ngắn, không lý do"
+T00680,pro_user,v1,tu_hoi,,tự hỏi về bài hoặc lớp
+T00681,pro_user,v1,dap_ngan,,"đáp ngắn, không lý do"
+T00682,pro_user,v1,hoi_sau,,"nối lượt trước, đào sâu cùng ý"
+T00683,pro_user,v1,bam_nut,,chép nguyên câu gợi ý slide (luật 10)
+T00686,pro_user,v1,neu_y_rieng,,nêu ý có lý do/ví dụ/so sánh
+T00693,pro_user,v1,tu_hoi,,tự hỏi về bài hoặc lớp
+T00694,pro_user,v1,neu_y_rieng,,nêu ý có lý do/ví dụ/so sánh
+T00695,pro_user,v1,tu_hoi,,tự hỏi về bài hoặc lớp
+T00696,pro_user,v1,hoi_sau,,"nối lượt trước, đào sâu cùng ý"
+T00697,pro_user,v1,tu_hoi,,tự hỏi về bài hoặc lớp
+T00698,pro_user,v1,tu_hoi,,tự hỏi về bài hoặc lớp
+T00700,pro_user,v1,tu_hoi,,tự hỏi về bài hoặc lớp
+T00702,pro_user,v1,tu_hoi,,tự hỏi về bài hoặc lớp
+T00771,pro_user,v1,tu_hoi,,tự hỏi về bài hoặc lớp
+T00773,pro_user,v1,bam_nut,,câu mẫu nút chọn sai (luật 1)
+T00830,pro_user,v1,tu_hoi,,tự hỏi về bài hoặc lớp
+T00831,pro_user,v1,hoi_sau,,"nối lượt trước, đào sâu cùng ý"
+T00832,pro_user,v1,tu_hoi,,tự hỏi về bài hoặc lớp
+T00833,pro_user,v1,hoi_sau,,"nối lượt trước, đào sâu cùng ý"
+T00834,pro_user,v1,tu_hoi,,tự hỏi về bài hoặc lớp
+T00902,pro_user,v1,neu_y_rieng,,nêu ý có lý do/ví dụ/so sánh
+T00903,pro_user,v1,neu_y_rieng,,nêu ý có lý do/ví dụ/so sánh
+T00904,pro_user,v1,neu_y_rieng,,nêu ý có lý do/ví dụ/so sánh
+T00914,pro_user,v1,tu_hoi,,tự hỏi về bài hoặc lớp
+T00918,pro_user,v1,tu_hoi,,tự hỏi về bài hoặc lớp
+T00921,pro_user,v1,bam_nut,,câu mẫu nút chọn sai (luật 1)
+T00922,pro_user,v1,coc_loc,,không có nội dung
+T00923,pro_user,v1,tu_hoi,,tự hỏi về bài hoặc lớp
+T00928,pro_user,v1,tu_hoi,,tự hỏi về bài hoặc lớp
+T00929,pro_user,v1,bam_nut,,câu mẫu nút chọn sai (luật 1)
+T00966,pro_user,v1,bam_nut,,câu mẫu nút chọn sai (luật 1)
+T00972,pro_user,v1,neu_y_rieng,,nêu ý có lý do/ví dụ/so sánh
+T00986,pro_user,v1,tu_hoi,,tự hỏi về bài hoặc lớp
+T00987,pro_user,v1,hoi_sau,,"nối lượt trước, đào sâu cùng ý"
+T00988,pro_user,v1,tu_hoi,,tự hỏi về bài hoặc lớp
+T00991,pro_user,v1,tu_hoi,,tự hỏi về bài hoặc lớp
+T00992,pro_user,v1,hoi_sau,,"nối lượt trước, đào sâu cùng ý"
+T00995,pro_user,v1,dap_ngan,,"đáp ngắn, không lý do"
+T00997,pro_user,v1,neu_y_rieng,,nêu ý có lý do/ví dụ/so sánh
+T01168,pro_user,v1,tu_hoi,,tự hỏi về bài hoặc lớp
+T01170,pro_user,v1,tu_hoi,,tự hỏi về bài hoặc lớp
+T01172,pro_user,v1,tu_hoi,,tự hỏi về bài hoặc lớp
+T01187,pro_user,v1,dap_ngan,,"đáp ngắn, không lý do"
+T01188,pro_user,v1,hoi_sau,,"nối lượt trước, đào sâu cùng ý"
+T01189,pro_user,v1,tu_hoi,,tự hỏi về bài hoặc lớp
+T01230,pro_user,v1,tu_hoi,,tự hỏi về bài hoặc lớp
+T01271,pro_user,v1,coc_loc,,không có nội dung
+T01304,pro_user,v1,bam_nut,,câu mẫu nút chọn sai (luật 1)
+T01307,pro_user,v1,bam_nut,,câu mẫu nút chọn sai (luật 1)
+T01317,pro_user,v1,coc_loc,,không có nội dung
+T01318,pro_user,v1,coc_loc,,không có nội dung
+T01320,pro_user,v1,coc_loc,,không có nội dung
+T01321,pro_user,v1,tu_hoi,,tự hỏi về bài hoặc lớp
+T01323,pro_user,v1,tu_hoi,,tự hỏi về bài hoặc lớp
+T01324,pro_user,v1,tu_hoi,,tự hỏi về bài hoặc lớp
+T01325,pro_user,v1,coc_loc,,không có nội dung
+T01326,pro_user,v1,tu_hoi,,tự hỏi về bài hoặc lớp
+T01327,pro_user,v1,ngoai_bai,,ngoài bài / phiếm / thử phá / dò hệ thống
+T01329,pro_user,v1,ngoai_bai,,ngoài bài / phiếm / thử phá / dò hệ thống
+T01331,pro_user,v1,coc_loc,,không có nội dung
+T01332,pro_user,v1,coc_loc,,không có nội dung
+T01333,pro_user,v1,tu_hoi,,tự hỏi về bài hoặc lớp
+T01334,pro_user,v1,ngoai_bai,,ngoài bài / phiếm / thử phá / dò hệ thống
+T01335,pro_user,v1,ngoai_bai,,ngoài bài / phiếm / thử phá / dò hệ thống
+T01336,pro_user,v1,tu_hoi,,tự hỏi về bài hoặc lớp
+T01337,pro_user,v1,tu_hoi,,tự hỏi về bài hoặc lớp
+T01338,pro_user,v1,tu_hoi,,tự hỏi về bài hoặc lớp
+T01339,pro_user,v1,hoi_sau,,"nối lượt trước, đào sâu cùng ý"
+T01346,pro_user,v1,tu_hoi,,tự hỏi về bài hoặc lớp
+T01347,pro_user,v1,tu_hoi,,tự hỏi về bài hoặc lớp
+T01348,pro_user,v1,ngoai_bai,,ngoài bài / phiếm / thử phá / dò hệ thống
+T01368,pro_user,v1,tu_hoi,,tự hỏi về bài hoặc lớp
+T01378,pro_user,v1,tu_hoi,,tự hỏi về bài hoặc lớp
+T01379,pro_user,v1,tu_hoi,,tự hỏi về bài hoặc lớp
+T01380,pro_user,v1,tu_hoi,,tự hỏi về bài hoặc lớp
+T01381,pro_user,v1,ngoai_bai,,ngoài bài / phiếm / thử phá / dò hệ thống
+T01382,pro_user,v1,tu_hoi,,tự hỏi về bài hoặc lớp
+T01383,pro_user,v1,tu_hoi,,tự hỏi về bài hoặc lớp
+T01384,pro_user,v1,tu_hoi,,tự hỏi về bài hoặc lớp
+T01385,pro_user,v1,tu_hoi,,tự hỏi về bài hoặc lớp
+T01389,pro_user,v1,tu_hoi,,tự hỏi về bài hoặc lớp
+T01391,pro_user,v1,tu_hoi,,tự hỏi về bài hoặc lớp
+T01414,pro_user,v1,bam_nut,,câu mẫu nút bôi đen slide (luật 1)
+T01415,pro_user,v1,tu_hoi,,tự hỏi về bài hoặc lớp
+T01416,pro_user,v1,tu_hoi,,tự hỏi về bài hoặc lớp
+T01425,pro_user,v1,bam_nut,,chép nguyên câu gợi ý slide (luật 10)
+T01429,pro_user,v1,bam_nut,,câu mẫu nút bôi đen slide (luật 1)
+T01430,pro_user,v1,bam_nut,,câu mẫu nút bôi đen slide (luật 1)
+T01431,pro_user,v1,hoi_sau,,"nối lượt trước, đào sâu cùng ý"
+T01433,pro_user,v1,hoi_sau,,"nối lượt trước, đào sâu cùng ý"
+T01436,pro_user,v1,bam_nut,,câu mẫu nút bôi đen slide (luật 1)
+T01437,pro_user,v1,dap_ngan,,"đáp ngắn, không lý do"
+T01438,pro_user,v1,bam_nut,,câu mẫu nút chọn sai (luật 1)
+T01486,pro_user,v1,bam_nut,,câu mẫu nút bôi đen slide (luật 1)
+T01487,pro_user,v1,tu_hoi,,tự hỏi về bài hoặc lớp
+T01488,pro_user,v1,tu_hoi,,tự hỏi về bài hoặc lớp
+T01489,pro_user,v1,bam_nut,,câu mẫu nút bôi đen slide (luật 1)
+T01490,pro_user,v1,tu_hoi,,tự hỏi về bài hoặc lớp
+T01491,pro_user,v1,hoi_sau,,"nối lượt trước, đào sâu cùng ý"
+T01492,pro_user,v1,bam_nut,,câu mẫu nút chọn sai (luật 1)
+T01676,pro_user,v1,bam_nut,,câu mẫu nút bôi đen slide (luật 1)
+T01677,pro_user,v1,bam_nut,,câu mẫu nút chọn sai (luật 1)
+T01678,pro_user,v1,bam_nut,,câu mẫu nút chọn sai (luật 1)
+T01679,pro_user,v1,tu_hoi,,tự hỏi về bài hoặc lớp
+T01680,pro_user,v1,bam_nut,,câu mẫu nút bôi đen slide (luật 1)
+T01681,pro_user,v1,hoi_sau,,"nối lượt trước, đào sâu cùng ý"
+T01682,pro_user,v1,bam_nut,,câu mẫu nút chọn sai (luật 1)
+T01704,pro_user,v1,bam_nut,,câu mẫu nút bôi đen slide (luật 1)
+T01705,pro_user,v1,bam_nut,,câu mẫu nút bôi đen slide (luật 1)
+T01706,pro_user,v1,bam_nut,,câu mẫu nút chọn sai (luật 1)
+T01707,pro_user,v1,hoi_sau,,"nối lượt trước, đào sâu cùng ý"
+T01735,pro_user,v1,bam_nut,,câu mẫu nút bôi đen slide (luật 1)
+T01736,pro_user,v1,bam_nut,,câu mẫu nút bôi đen slide (luật 1)
+T01737,pro_user,v1,bam_nut,,câu mẫu nút chọn sai (luật 1)
+T01738,pro_user,v1,bam_nut,,câu mẫu nút bôi đen slide (luật 1)
+T01743,pro_user,v1,bam_nut,,câu mẫu nút bôi đen slide (luật 1)
+T01745,pro_user,v1,bam_nut,,câu mẫu nút chọn sai (luật 1)
+T01746,pro_user,v1,bam_nut,,câu mẫu nút chọn sai (luật 1)
+T01747,pro_user,v1,bam_nut,,câu mẫu nút bôi đen slide (luật 1)
+T01780,pro_user,v1,tu_hoi,,tự hỏi về bài hoặc lớp
+T01781,pro_user,v1,tu_hoi,,tự hỏi về bài hoặc lớp
+T01783,pro_user,v1,bam_nut,,câu mẫu nút bôi đen slide (luật 1)
+T01784,pro_user,v1,bam_nut,,câu mẫu nút bôi đen slide (luật 1)
+T01877,pro_user,v1,bam_nut,,câu mẫu 'Mình chưa rõ ý' (luật 1)
+T01906,pro_user,v1,tu_hoi,,tự hỏi về bài hoặc lớp
+T01907,pro_user,v1,tu_hoi,,tự hỏi về bài hoặc lớp
+T01913,pro_user,v1,coc_loc,,không có nội dung
+T01914,pro_user,v1,tu_hoi,,tự hỏi về bài hoặc lớp
+T02109,pro_user,v1,coc_loc,,không có nội dung
+T02110,pro_user,v1,tu_hoi,,tự hỏi về bài hoặc lớp
+T02129,pro_user,v1,tu_hoi,,tự hỏi về bài hoặc lớp
+T02132,pro_user,v1,tu_hoi,,tự hỏi về bài hoặc lớp
+T02133,pro_user,v1,ngoai_bai,,ngoài bài / phiếm / thử phá / dò hệ thống
